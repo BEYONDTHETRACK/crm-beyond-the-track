@@ -6,114 +6,14 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Économique · Pilotage Beyond The Track</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Oswald:wght@500;600&display=swap">
-<style>
-body{margin:0;background:#F7F3EC;color:#2A1408;font-family:Lato,sans-serif;font-size:14px;line-height:1.45}
-h1,h2{font-family:Oswald,sans-serif;font-weight:600;margin:0}
-h2{font-size:17px;letter-spacing:.03em;text-transform:uppercase}
-.nav a{display:block;padding:11px 12px;border-radius:8px;color:#6B5A4E;text-decoration:none}
-.nav a:hover{color:#2A1408;background:#F1EADF}
-.nav a.on{color:#2A1408;background:#F0A014;font-weight:700}
-.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip}
-.t th,.t td{padding:11px 12px;text-align:left;border-bottom:1px solid #E5DACB}
-.t thead th{font-size:12px;color:#6B5A4E;text-transform:uppercase;letter-spacing:.05em}
-.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
-.t tfoot td,.t tfoot th{border-bottom:0;border-top:1px solid #6B5A4E}
-.chip{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;font-weight:700}
-.pn{background:#FFFFFF;border:1px solid #E5DACB;border-radius:12px;padding:20px;box-sizing:border-box}
-.mu{color:#6B5A4E}
-.bt{font:inherit;min-height:44px;padding:0 14px;border-radius:99px;border:1px solid #E5DACB;background:transparent;color:#2A1408;cursor:pointer}
-.bt.on{background:#F0A014;border-color:#F0A014;color:#2A1408;font-weight:700}
-.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
-</style>
+<link rel="stylesheet" href="assets/styles.css">
 <script src="assets/verrou.js"></script>
 </head>
 <body>
-<div style="display: flex; flex-wrap: wrap; min-height: 100vh">
-<nav class="nav" style="flex: 1 1 210px; box-sizing: border-box; padding: 24px 16px; background: #FFFFFF; border-right: 1px solid #E5DACB; display: flex; flex-direction: column; gap: 4px">
-<div style="font-family: Oswald, sans-serif; font-weight: 600; font-size: 20px; letter-spacing: 0.04em; color: #A86000; padding: 0 12px">BEYOND THE TRACK</div>
-<div class="mu" style="font-size: 12px; padding: 0 12px 20px">Pilotage · SASU</div>
-<a href="index.html">Vue d'ensemble</a>
-<a href="contacts.html">Contacts</a>
-<a href="course.html">Courses</a>
-<a href="partenaires.html">Partenaires</a>
-<a href="pipelines.html">Pipelines</a>
-<a href="analytique.html">Analytique</a>
-<a href="economique.html" class="on">Économique</a>
-<a href="objectifs.html">Objectifs</a>
-<a href="reglages.html">Réglages</a>
-</nav>
-<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 28px 32px; display: flex; flex-direction: column; gap: 20px">
-<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end">
-<div style="flex-grow: 1">
-<h1 style="font-size: 34px">Économique</h1>
-<div class="mu">Résultat simplifié par marque · décembre 2026 · ce n'est pas la comptabilité</div>
-</div>
-<span class="chip" style="border: 1px dashed #6B5A4E; color: #6B5A4E">Données d'exemple</span>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
-<div class="pn"><div class="mu" style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em">Chiffre d'affaires</div><div style="font-family: Oswald, sans-serif; font-size: 36px; color: #A86000">5 990 €</div><div class="mu">Stripe, Njuko, Webflow</div></div>
-<div class="pn"><div class="mu" style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em">Charges fixes par marque</div><div style="font-family: Oswald, sans-serif; font-size: 36px">126 €</div><div class="mu">saisies à la main</div></div>
-<div class="pn"><div class="mu" style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em">Charges partagées</div><div style="font-family: Oswald, sans-serif; font-size: 36px">200 €</div><div class="mu">ventilées par clé</div></div>
-<div class="pn"><div class="mu" style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em">Résultat simplifié</div><div style="font-family: Oswald, sans-serif; font-size: 36px; color: #1F5A1A">5 664 €</div><div class="mu">toutes marques</div></div>
-</div>
-<section class="pn" style="display: flex; flex-direction: column; gap: 12px">
-<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center">
-<h2 style="flex-grow: 1">Résultat par marque</h2>
-<span class="mu">Clé de répartition :</span>
-<button class="bt" id="bFixe" type="button">Pourcentage fixe</button>
-<button class="bt" id="bPro" type="button">Prorata du chiffre d'affaires</button>
-</div>
-<div style="overflow-x: auto">
-<table class="t" style="min-width: 680px">
-<thead><tr><th scope="col" style="width: 24%">Marque</th><th scope="col" style="width: 16%; text-align: right">Chiffre d'affaires</th><th scope="col" style="width: 15%; text-align: right">Charges fixes</th><th scope="col" style="width: 12%; text-align: right">Clé</th><th scope="col" style="width: 16%; text-align: right">Part des charges partagées</th><th scope="col" style="width: 17%; text-align: right">Résultat</th></tr></thead>
-<tbody>
-<tr><th scope="row"><span class="dot" style="background: #F0A014"></span>Beyond The Track</th><td style="text-align: right">4 200 €</td><td style="text-align: right">48 €</td><td style="text-align: right"><span id="k0"></span></td><td style="text-align: right"><span id="p0"></span></td><td style="text-align: right; font-weight: 700"><span id="r0"></span></td></tr>
-<tr><th scope="row"><span class="dot" style="background: #7CC4F0"></span>Sillage</th><td style="text-align: right">1 150 €</td><td style="text-align: right">49 €</td><td style="text-align: right"><span id="k1"></span></td><td style="text-align: right"><span id="p1"></span></td><td style="text-align: right; font-weight: 700"><span id="r1"></span></td></tr>
-<tr><th scope="row"><span class="dot" style="background: #E8825E"></span>UltraRide</th><td style="text-align: right">640 €</td><td style="text-align: right">29 €</td><td style="text-align: right"><span id="k2"></span></td><td style="text-align: right"><span id="p2"></span></td><td style="text-align: right; font-weight: 700"><span id="r2"></span></td></tr>
-<tr><th scope="row"><span class="dot" style="background: #B7A6F2"></span>Beyond Event</th><td style="text-align: right">0 €</td><td style="text-align: right">0 €</td><td style="text-align: right"><span id="k3"></span></td><td style="text-align: right"><span id="p3"></span></td><td style="text-align: right; font-weight: 700"><span id="r3"></span></td></tr>
-</tbody>
-<tfoot><tr><th scope="row">Total SASU</th><td style="text-align: right; font-weight: 700">5 990 €</td><td style="text-align: right; font-weight: 700">126 €</td><td style="text-align: right; font-weight: 700">100 %</td><td style="text-align: right; font-weight: 700">200 €</td><td style="text-align: right; font-weight: 700; color: #1F5A1A">5 664 €</td></tr></tfoot>
-</table>
-</div>
-<div class="mu" style="font-size: 13px"><span id="modeNote"></span></div>
-</section>
-<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
-<section class="pn" style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between"><h2>Charges fixes par marque</h2><button class="bt" style="border-radius: 8px">+ Ajouter une charge</button></div>
-<div style="overflow-x: auto">
-<table class="t" style="min-width: 360px">
-<thead><tr><th scope="col" style="width: 40%">Charge</th><th scope="col" style="width: 36%">Marque</th><th scope="col" style="width: 24%; text-align: right">Par mois</th></tr></thead>
-<tbody>
-<tr><th scope="row">Supabase</th><td><span class="dot" style="background: #7CC4F0"></span>Sillage</td><td style="text-align: right">25 €</td></tr>
-<tr><th scope="row">Cloudflare</th><td><span class="dot" style="background: #7CC4F0"></span>Sillage</td><td style="text-align: right">20 €</td></tr>
-<tr><th scope="row">GitHub</th><td><span class="dot" style="background: #7CC4F0"></span>Sillage</td><td style="text-align: right">4 €</td></tr>
-<tr><th scope="row">Supabase</th><td><span class="dot" style="background: #E8825E"></span>UltraRide</td><td style="text-align: right">25 €</td></tr>
-<tr><th scope="row">GitHub</th><td><span class="dot" style="background: #E8825E"></span>UltraRide</td><td style="text-align: right">4 €</td></tr>
-<tr><th scope="row">Webflow</th><td><span class="dot" style="background: #F0A014"></span>Beyond The Track</td><td style="text-align: right">29 €</td></tr>
-<tr><th scope="row">Brevo</th><td><span class="dot" style="background: #F0A014"></span>Beyond The Track</td><td style="text-align: right">19 €</td></tr>
-</tbody>
-</table>
-</div>
-</section>
-<section class="pn" style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<h2>Charges partagées</h2>
-<div style="overflow-x: auto">
-<table class="t" style="min-width: 360px">
-<thead><tr><th scope="col" style="width: 46%">Charge</th><th scope="col" style="width: 30%">Répartition</th><th scope="col" style="width: 24%; text-align: right">Par mois</th></tr></thead>
-<tbody>
-<tr><th scope="row">Abonnement Claude Max</th><td><span class="modeLabel"></span></td><td style="text-align: right">180 €</td></tr>
-<tr><th scope="row">Google Workspace</th><td><span class="modeLabel"></span></td><td style="text-align: right">20 €</td></tr>
-</tbody>
-</table>
-</div>
-<h2 style="margin-top: 8px">Clé en pourcentage fixe</h2>
-<div style="display: flex; height: 28px; border-radius: 6px; overflow: hidden" role="img" aria-label="Beyond The Track 40 %, Sillage 30 %, UltraRide 20 %, Beyond Event 10 %">
-<div style="width: 40%; background: #F0A014"></div><div style="width: 30%; background: #7CC4F0"></div><div style="width: 20%; background: #E8825E"></div><div style="width: 10%; background: #B7A6F2"></div>
-</div>
-<div class="mu" style="font-size: 13px">Beyond The Track 40 % · Sillage 30 % · UltraRide 20 % · Beyond Event 10 %. Réglable à la main, charge par charge.</div>
-<div class="mu" style="font-size: 13px">Chaque recette et chaque charge porte sa marque : le jour où une marque devient sa propre société, son périmètre se détache avec son historique.</div>
-</section>
-</div>
+<div class="app">
+<nav class="nav"><div class="logo">BEYOND THE TRACK</div><div class="mu sm pad">Pilotage · SASU</div><a href="index.html">Vue d'ensemble</a><a href="contacts.html">Contacts</a><a href="course.html">Courses</a><a href="partenaires.html">Partenaires</a><a href="pipelines.html">Pipelines</a><a href="analytique.html">Analytique</a><a href="economique.html" class="on">Économique</a><a href="objectifs.html">Objectifs</a><a href="reglages.html">Réglages</a></nav>
+<main>
+<div class="top"><div class="grow"><h1>Économique</h1><div class="mu">Résultat simplifié par marque · ce n'est pas la comptabilité</div></div></div><div class="kpis"><div class="pn"><div class="lb">Chiffre d'affaires</div><div class="kv">0 €</div><div class="mu"></div></div><div class="pn"><div class="lb">Charges fixes par marque</div><div class="kv">0 €</div><div class="mu">saisies à la main</div></div><div class="pn"><div class="lb">Charges partagées</div><div class="kv">0 €</div><div class="mu">ventilées par clé</div></div><div class="pn"><div class="lb">Résultat simplifié</div><div class="kv">0 €</div><div class="mu">toutes marques</div></div></div><section class="pn col"><div class="hd"><h2>Résultat par marque</h2><div class="tabs"><span class="mu">Clé de répartition :</span><button type="button" class="bt" id="bFixe">Pourcentage fixe</button><button type="button" class="bt" id="bPro">Prorata du chiffre d'affaires</button></div></div><div class="sx"><table class="t" style="min-width:680px"><thead><tr><th scope="col">Marque</th><th scope="col" class="r">Chiffre d'affaires</th><th scope="col" class="r">Charges fixes</th><th scope="col" class="r">Clé</th><th scope="col" class="r">Part des charges partagées</th><th scope="col" class="r">Résultat</th></tr></thead><tbody><tr><th scope="row"><span class="dot" style="background:#F0A014"></span>Beyond The Track</th><td class="r">0 €</td><td class="r">0 €</td><td class="r"><span class="cle"></span></td><td class="r">0 €</td><td class="r">0 €</td></tr><tr><th scope="row"><span class="dot" style="background:#7CC4F0"></span>Sillage</th><td class="r">0 €</td><td class="r">0 €</td><td class="r"><span class="cle"></span></td><td class="r">0 €</td><td class="r">0 €</td></tr><tr><th scope="row"><span class="dot" style="background:#E8825E"></span>UltraRide</th><td class="r">0 €</td><td class="r">0 €</td><td class="r"><span class="cle"></span></td><td class="r">0 €</td><td class="r">0 €</td></tr><tr><th scope="row"><span class="dot" style="background:#B7A6F2"></span>Beyond Event</th><td class="r">0 €</td><td class="r">0 €</td><td class="r"><span class="cle"></span></td><td class="r">0 €</td><td class="r">0 €</td></tr><tr><th scope="row">Total SASU</th><td class="r">0 €</td><td class="r">0 €</td><td class="r">—</td><td class="r">0 €</td><td class="r">0 €</td></tr></tbody></table></div><div class="mu sm" id="modeNote"></div></section><div class="rw"><section class="pn col" style="flex:1 1 380px;min-width:0"><div class="hd"><h2>Charges fixes par marque</h2><button type="button" class="bt2">+ Ajouter une charge</button></div><div class="sx"><table class="t" style="min-width:360px"><thead><tr><th scope="col">Charge</th><th scope="col">Marque</th><th scope="col" class="r">Par mois</th></tr></thead><tbody></tbody></table></div><div class="vide">Aucune charge saisie.</div></section><section class="pn col" style="flex:1 1 380px;min-width:0"><div class="hd"><h2>Charges partagées</h2><button type="button" class="bt2">+ Ajouter une charge</button></div><div class="sx"><table class="t" style="min-width:360px"><thead><tr><th scope="col">Charge</th><th scope="col">Répartition</th><th scope="col" class="r">Par mois</th></tr></thead><tbody></tbody></table></div><div class="vide">Aucune charge partagée.</div></section></div>
 </main>
 </div>
 <script src="assets/economique.js"></script>

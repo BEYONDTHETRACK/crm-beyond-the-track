@@ -6,98 +6,14 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Objectifs et alertes · Pilotage Beyond The Track</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Oswald:wght@500;600&display=swap">
-<style>
-body{margin:0;background:#F7F3EC;color:#2A1408;font-family:Lato,sans-serif;font-size:14px;line-height:1.45}
-h1,h2{font-family:Oswald,sans-serif;font-weight:600;margin:0}
-h2{font-size:17px;letter-spacing:.03em;text-transform:uppercase}
-.nav a{display:block;padding:11px 12px;border-radius:8px;color:#6B5A4E;text-decoration:none}
-.nav a:hover{color:#2A1408;background:#F1EADF}
-.nav a.on{color:#2A1408;background:#F0A014;font-weight:700}
-.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip}
-.t th,.t td{padding:11px 12px;text-align:left;border-bottom:1px solid #E5DACB}
-.t thead th{font-size:12px;color:#6B5A4E;text-transform:uppercase;letter-spacing:.05em}
-.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
-.chip{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;font-weight:700}
-.pn{background:#FFFFFF;border:1px solid #E5DACB;border-radius:12px;padding:20px;box-sizing:border-box}
-.mu{color:#6B5A4E}
-.bt{font:inherit;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid #E5DACB;background:#FFFFFF;color:#2A1408;cursor:pointer}
-.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
-.tr{height:10px;border-radius:5px;background:#E5DACB;margin-top:6px}
-.bar{height:10px;border-radius:5px;background:#F0A014}
-</style>
+<link rel="stylesheet" href="assets/styles.css">
 <script src="assets/verrou.js"></script>
 </head>
 <body>
-<div style="display: flex; flex-wrap: wrap; min-height: 100vh">
-<nav class="nav" style="flex: 1 1 210px; box-sizing: border-box; padding: 24px 16px; background: #FFFFFF; border-right: 1px solid #E5DACB; display: flex; flex-direction: column; gap: 4px">
-<div style="font-family: Oswald, sans-serif; font-weight: 600; font-size: 20px; letter-spacing: 0.04em; color: #A86000; padding: 0 12px">BEYOND THE TRACK</div>
-<div class="mu" style="font-size: 12px; padding: 0 12px 20px">Pilotage · SASU</div>
-<a href="index.html">Vue d'ensemble</a>
-<a href="contacts.html">Contacts</a>
-<a href="course.html">Courses</a>
-<a href="partenaires.html">Partenaires</a>
-<a href="pipelines.html">Pipelines</a>
-<a href="analytique.html">Analytique</a>
-<a href="economique.html">Économique</a>
-<a href="objectifs.html" class="on">Objectifs</a>
-<a href="reglages.html">Réglages</a>
-</nav>
-<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 28px 32px; display: flex; flex-direction: column; gap: 20px">
-<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end">
-<div style="flex-grow: 1">
-<h1 style="font-size: 34px">Objectifs et alertes</h1>
-<div class="mu">Où en est chaque marque, et ce qui demande ton attention</div>
-</div>
-<span class="chip" style="border: 1px dashed #6B5A4E; color: #6B5A4E">Données d'exemple</span>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
-<section class="pn" style="flex: 3 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between"><h2>Objectifs</h2><button class="bt">+ Nouvel objectif</button></div>
-<div><div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px"><span><span class="dot" style="background: #F0A014"></span>Inscriptions Beyond Borders 2027 · avant le 12 mai</span><strong>38 / 140</strong></div><div class="tr"><div class="bar" style="width: 27%"></div></div><div class="mu" style="font-size: 13px; margin-top: 4px">Dans le rythme prévu</div></div>
-<div><div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px"><span><span class="dot" style="background: #7CC4F0"></span>Abonnés Sillage · fin mars 2027</span><strong>150 / 300</strong></div><div class="tr"><div class="bar" style="width: 50%"></div></div><div class="mu" style="font-size: 13px; margin-top: 4px">Dans le rythme prévu</div></div>
-<div><div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px"><span><span class="dot" style="background: #E8825E"></span>Abonnés UltraRide · fin mars 2027</span><strong>62 / 150</strong></div><div class="tr"><div class="bar" style="width: 41%; background: #C85028"></div></div><div style="font-size: 13px; margin-top: 4px; color: #8A2A0C">En retard de 3 semaines sur le rythme prévu</div></div>
-<div><div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px"><span>Chiffre d'affaires SASU · décembre</span><strong>5 990 / 8 000 €</strong></div><div class="tr"><div class="bar" style="width: 75%"></div></div><div class="mu" style="font-size: 13px; margin-top: 4px">Dans le rythme prévu</div></div>
-</section>
-<section class="pn" style="flex: 2 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-<h2>Alertes</h2>
-<div style="display: flex; gap: 12px; align-items: flex-start"><span class="chip" style="background: #F9DDD3; color: #8A2A0C; flex-shrink: 0">Urgent</span><div><strong>Njuko : le dernier import a échoué.</strong><div class="mu" style="font-size: 13px">Aucune inscription reçue depuis hier 18 h.</div></div></div>
-<div style="display: flex; gap: 12px; align-items: flex-start"><span class="chip" style="background: #FBE6BD; color: #6B4300; flex-shrink: 0">À voir</span><div><strong>Pic de désabonnements.</strong><div class="mu" style="font-size: 13px">Trois fois plus que d'habitude après la campagne du 10/12.</div></div></div>
-<div style="display: flex; gap: 12px; align-items: flex-start"><span class="chip" style="background: #FBE6BD; color: #6B4300; flex-shrink: 0">À voir</span><div><strong>UltraRide en retard sur son objectif.</strong><div class="mu" style="font-size: 13px">62 abonnés pour 80 attendus à cette date.</div></div></div>
-<div style="display: flex; gap: 12px; align-items: flex-start"><span class="chip" style="background: #DDF0D8; color: #1F5A1A; flex-shrink: 0">Bonne nouvelle</span><div><strong>Meilleure journée d'inscriptions du mois.</strong><div class="mu" style="font-size: 13px">7 inscriptions hier, après la vidéo du CP 1.</div></div></div>
-</section>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
-<section class="pn" style="flex: 3 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<h2>Passerelles entre marques</h2>
-<div style="overflow-x: auto">
-<table class="t" style="min-width: 480px">
-<thead><tr><th scope="col" style="width: 56%">Passerelle</th><th scope="col" style="width: 18%; text-align: right">Contacts</th><th scope="col" style="width: 26%; text-align: right">Part</th></tr></thead>
-<tbody>
-<tr><th scope="row">Participants de course avec un compte Sillage</th><td style="text-align: right">310</td><td style="text-align: right">19 % des participants</td></tr>
-<tr><th scope="row">Participants de course avec un compte UltraRide</th><td style="text-align: right">180</td><td style="text-align: right">11 % des participants</td></tr>
-<tr><th scope="row">Abonnés Sillage jamais venus en course</th><td style="text-align: right">410</td><td style="text-align: right">57 % des comptes Sillage</td></tr>
-<tr><th scope="row">Comptes Sillage et UltraRide à la fois</th><td style="text-align: right">140</td><td style="text-align: right">19 % des comptes Sillage</td></tr>
-<tr><th scope="row">Présents sur les trois marques</th><td style="text-align: right">95</td><td style="text-align: right">4 % des contacts</td></tr>
-</tbody>
-</table>
-</div>
-<div class="mu" style="font-size: 13px">Chaque ligne ouvre le segment correspondant dans Contacts.</div>
-</section>
-<section class="pn" style="flex: 2 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<h2>Récap du lundi</h2>
-<div class="mu">Un mail chaque lundi à 8 h avec les chiffres de la semaine.</div>
-<div style="background: #F1EADF; border-radius: 8px; padding: 16px; display: flex; flex-direction: column; gap: 6px">
-<strong>Semaine du 7 au 13 décembre</strong>
-<div>Inscriptions : 19 (+6 par rapport à la semaine d'avant)</div>
-<div>Nouveaux abonnés aux applications : 12</div>
-<div>Chiffre d'affaires : 2 840 €</div>
-<div>Nouveaux contacts : 54</div>
-<div>Alertes ouvertes : 3</div>
-</div>
-<div><div class="mu" style="font-size: 12px">Envoyé à</div><div>[E-MAIL D'ANTOINE]</div></div>
-<button class="bt" style="align-self: flex-start">Modifier le contenu</button>
-</section>
-</div>
+<div class="app">
+<nav class="nav"><div class="logo">BEYOND THE TRACK</div><div class="mu sm pad">Pilotage · SASU</div><a href="index.html">Vue d'ensemble</a><a href="contacts.html">Contacts</a><a href="course.html">Courses</a><a href="partenaires.html">Partenaires</a><a href="pipelines.html">Pipelines</a><a href="analytique.html">Analytique</a><a href="economique.html">Économique</a><a href="objectifs.html" class="on">Objectifs</a><a href="reglages.html">Réglages</a></nav>
+<main>
+<div class="top"><div class="grow"><h1>Objectifs et alertes</h1><div class="mu">Où en est chaque marque, et ce qui demande ton attention</div></div></div><div class="rw"><section class="pn col" style="flex:3 1 480px;min-width:0"><div class="hd"><h2>Objectifs</h2><button type="button" class="bt2">+ Nouvel objectif</button></div><div class="vide">Aucun objectif défini.</div></section><section class="pn col" style="flex:2 1 340px;min-width:0"><div class="hd"><h2>Alertes</h2></div><div class="vide">Aucune alerte.</div></section></div><div class="rw"><section class="pn col" style="flex:3 1 480px;min-width:0"><div class="hd"><h2>Passerelles entre marques</h2></div><div class="sx"><table class="t" style="min-width:420px"><thead><tr><th scope="col">Passerelle</th><th scope="col" class="r">Contacts</th></tr></thead><tbody><tr><th scope="row">Participants de course avec un compte Sillage</th><td class="r">0</td></tr><tr><th scope="row">Participants de course avec un compte UltraRide</th><td class="r">0</td></tr><tr><th scope="row">Abonnés Sillage jamais venus en course</th><td class="r">0</td></tr><tr><th scope="row">Comptes Sillage et UltraRide à la fois</th><td class="r">0</td></tr><tr><th scope="row">Présents sur les trois marques</th><td class="r">0</td></tr></tbody></table></div></section><section class="pn col" style="flex:2 1 340px;min-width:0"><div class="hd"><h2>Récap du lundi</h2><button type="button" class="bt2">Configurer</button></div><div class="mu">Un mail chaque lundi avec les chiffres de la semaine.</div><div class="vide">Non configuré.</div></section></div>
 </main>
 </div>
 </body>

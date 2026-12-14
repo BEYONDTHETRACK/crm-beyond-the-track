@@ -6,117 +6,14 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Vue d'ensemble · Pilotage Beyond The Track</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Oswald:wght@500;600&display=swap">
-<style>
-body{margin:0;background:#F7F3EC;color:#2A1408;font-family:Lato,sans-serif;font-size:14px;line-height:1.45}
-h1,h2{font-family:Oswald,sans-serif;font-weight:600;margin:0}
-h2{font-size:17px;letter-spacing:.03em;text-transform:uppercase}
-.nav a{display:block;padding:11px 12px;border-radius:8px;color:#6B5A4E;text-decoration:none}
-.nav a:hover{color:#2A1408;background:#F1EADF}
-.nav a.on{color:#2A1408;background:#F0A014;font-weight:700}
-.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip}
-.t th,.t td{padding:11px 12px;text-align:left;border-bottom:1px solid #E5DACB}
-.t thead th{font-size:12px;color:#6B5A4E;text-transform:uppercase;letter-spacing:.05em}
-.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
-.chip{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;font-weight:700}
-.pn{background:#FFFFFF;border:1px solid #E5DACB;border-radius:12px;padding:20px;box-sizing:border-box}
-.mu{color:#6B5A4E}
-.bt{font:inherit;min-height:44px;padding:0 14px;border-radius:99px;border:1px solid #E5DACB;background:transparent;color:#2A1408;cursor:pointer}
-.bt.on{background:#501400;color:#FFFFFF;font-weight:700}
-.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
-</style>
+<link rel="stylesheet" href="assets/styles.css">
 <script src="assets/verrou.js"></script>
 </head>
 <body>
-<div style="display: flex; flex-wrap: wrap; min-height: 100vh">
-<nav class="nav" style="flex: 1 1 210px; box-sizing: border-box; padding: 24px 16px; background: #FFFFFF; border-right: 1px solid #E5DACB; display: flex; flex-direction: column; gap: 4px">
-<div style="font-family: Oswald, sans-serif; font-weight: 600; font-size: 20px; letter-spacing: 0.04em; color: #A86000; padding: 0 12px">BEYOND THE TRACK</div>
-<div class="mu" style="font-size: 12px; padding: 0 12px 20px">Pilotage · SASU</div>
-<a href="index.html" class="on">Vue d'ensemble</a>
-<a href="contacts.html">Contacts</a>
-<a href="course.html">Courses</a>
-<a href="partenaires.html">Partenaires</a>
-<a href="pipelines.html">Pipelines</a>
-<a href="analytique.html">Analytique</a>
-<a href="economique.html">Économique</a>
-<a href="objectifs.html">Objectifs</a>
-<a href="reglages.html">Réglages</a>
-</nav>
-<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 28px 32px; display: flex; flex-direction: column; gap: 20px">
-<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
-<button class="bt on">Toutes les marques</button>
-<button class="bt"><span class="dot" style="background: #F0A014"></span>Beyond The Track</button>
-<button class="bt"><span class="dot" style="background: #7CC4F0"></span>Sillage</button>
-<button class="bt"><span class="dot" style="background: #E8825E"></span>UltraRide</button>
-<button class="bt"><span class="dot" style="background: #B7A6F2"></span>Beyond Event</button>
-<span class="chip" style="margin-left: auto; border: 1px dashed #6B5A4E; color: #6B5A4E">Données d'exemple</span>
-</div>
-<div>
-<h1 style="font-size: 34px">Vue d'ensemble</h1>
-<div class="mu">Toutes les marques réunies · décembre 2026</div>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
-<div class="pn"><div class="mu" style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em">Contacts uniques</div><div style="font-family: Oswald, sans-serif; font-size: 36px">2 480</div><div class="mu">une fiche par personne</div></div>
-<div class="pn"><div class="mu" style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em">Chiffre d'affaires du mois</div><div style="font-family: Oswald, sans-serif; font-size: 36px; color: #A86000">5 990 €</div><div class="mu">Stripe, Njuko, Webflow</div></div>
-<div class="pn"><div class="mu" style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em">Inscriptions du mois</div><div style="font-family: Oswald, sans-serif; font-size: 36px">38</div><div class="mu">Beyond Borders 2027</div></div>
-<div class="pn"><div class="mu" style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em">Abonnés aux applications</div><div style="font-family: Oswald, sans-serif; font-size: 36px">212</div><div class="mu">Sillage et UltraRide</div></div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
-<section class="pn" style="flex: 3 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<h2>Par marque</h2>
-<div style="overflow-x: auto">
-<table class="t" style="min-width: 520px">
-<thead><tr><th scope="col" style="width: 34%">Marque</th><th scope="col" style="width: 16%; text-align: right">Contacts</th><th scope="col" style="width: 18%; text-align: right">CA du mois</th><th scope="col" style="width: 16%; text-align: right">Audience</th><th scope="col" style="width: 16%; text-align: right">Sessions site</th></tr></thead>
-<tbody>
-<tr><th scope="row"><span class="dot" style="background: #F0A014"></span>Beyond The Track</th><td style="text-align: right">1 640</td><td style="text-align: right">4 200 €</td><td style="text-align: right">6 300</td><td style="text-align: right">3 900</td></tr>
-<tr><th scope="row"><span class="dot" style="background: #7CC4F0"></span>Sillage</th><td style="text-align: right">720</td><td style="text-align: right">1 150 €</td><td style="text-align: right">1 100</td><td style="text-align: right">1 450</td></tr>
-<tr><th scope="row"><span class="dot" style="background: #E8825E"></span>UltraRide</th><td style="text-align: right">540</td><td style="text-align: right">640 €</td><td style="text-align: right">900</td><td style="text-align: right">820</td></tr>
-<tr><th scope="row"><span class="dot" style="background: #B7A6F2"></span>Beyond Event</th><td style="text-align: right">0</td><td style="text-align: right">0 €</td><td style="text-align: right">0</td><td style="text-align: right">0</td></tr>
-</tbody>
-</table>
-</div>
-<div class="mu" style="font-size: 13px">Un contact présent sur plusieurs marques est compté une fois dans le total, et une fois dans chaque marque.</div>
-</section>
-<section class="pn" style="flex: 2 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<h2>Connecteurs</h2>
-<div style="display: flex; justify-content: space-between; gap: 12px"><span>Brevo</span><span class="chip" style="background: #DDF0D8; color: #1F5A1A">Temps réel</span></div>
-<div style="display: flex; justify-content: space-between; gap: 12px"><span>Stripe</span><span class="chip" style="background: #DDF0D8; color: #1F5A1A">Temps réel</span></div>
-<div style="display: flex; justify-content: space-between; gap: 12px"><span>Comptes Sillage et UltraRide</span><span class="chip" style="background: #DDF0D8; color: #1F5A1A">Temps réel</span></div>
-<div style="display: flex; justify-content: space-between; gap: 12px"><span>Google Analytics</span><span class="chip" style="background: #E5DACB; color: #2A1408">Relevé quotidien</span></div>
-<div style="display: flex; justify-content: space-between; gap: 12px"><span>Meta (Instagram, Facebook)</span><span class="chip" style="background: #E5DACB; color: #2A1408">Relevé via Chrome</span></div>
-<div style="display: flex; justify-content: space-between; gap: 12px"><span>Njuko</span><span class="chip" style="background: #FBE6BD; color: #6B4300">Accès à vérifier</span></div>
-</section>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
-<section class="pn" style="flex: 3 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-<h2>Activité récente</h2>
-<div style="display: flex; gap: 12px; align-items: baseline"><span class="mu" style="width: 48px; flex-shrink: 0">10:42</span><span style="flex-grow: 1">Jean-Michel D. s'inscrit à Beyond Borders 2027 · 1 200 km solo</span><span class="chip" style="background: #E5DACB">Njuko</span></div>
-<div style="display: flex; gap: 12px; align-items: baseline"><span class="mu" style="width: 48px; flex-shrink: 0">10:15</span><span style="flex-grow: 1">Nouvel abonnement Sillage · carte passée en « Abonné »</span><span class="chip" style="background: #E5DACB">Stripe</span></div>
-<div style="display: flex; gap: 12px; align-items: baseline"><span class="mu" style="width: 48px; flex-shrink: 0">09:30</span><span style="flex-grow: 1">14 clics sur le mail « Ouverture des inscriptions » · cartes passées en « Intéressé »</span><span class="chip" style="background: #E5DACB">Brevo</span></div>
-<div style="display: flex; gap: 12px; align-items: baseline"><span class="mu" style="width: 48px; flex-shrink: 0">08:05</span><span style="flex-grow: 1">Commande boutique · sweat à capuche</span><span class="chip" style="background: #E5DACB">Webflow</span></div>
-<div style="display: flex; gap: 12px; align-items: baseline"><span class="mu" style="width: 48px; flex-shrink: 0">Hier</span><span style="flex-grow: 1">Création d'un compte UltraRide</span><span class="chip" style="background: #E5DACB">UltraRide</span></div>
-</section>
-<section class="pn" style="flex: 2 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 12px; border-color: #C85028">
-<h2>Doublons probables</h2>
-<div style="font-family: Oswald, sans-serif; font-size: 36px">3 <span class="mu" style="font-family: Lato, sans-serif; font-size: 14px">fiches à vérifier</span></div>
-<div class="mu">Même nom, prénom et date de naissance, mais e-mails différents. La fusion reste manuelle.</div>
-<a href="contact.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: #F0A014; color: #2A1408; font-weight: 700; text-decoration: none; align-self: flex-start">Vérifier les doublons</a>
-</section>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
-<section class="pn" style="flex: 3 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
-<h2 style="margin-bottom: 8px">À faire aujourd'hui</h2>
-<label style="display: flex; gap: 12px; align-items: center; min-height: 44px"><input type="checkbox"><span style="flex-grow: 1">Relancer ZEFAL après l'envoi du rapport d'audience</span><span class="chip" style="background: #E5DACB">Partenaires</span></label>
-<label style="display: flex; gap: 12px; align-items: center; min-height: 44px"><input type="checkbox"><span style="flex-grow: 1">Vérifier les 3 doublons probables</span><span class="chip" style="background: #E5DACB">Contacts</span></label>
-<label style="display: flex; gap: 12px; align-items: center; min-height: 44px"><input type="checkbox"><span style="flex-grow: 1">Rappeler Lucie F., inscription commencée depuis 5 jours</span><span class="chip" style="background: #E5DACB">Pipelines</span></label>
-<div style="display: flex; gap: 12px; align-items: center; min-height: 44px; border-top: 1px solid #E5DACB; margin-top: 8px; padding-top: 8px"><span class="chip" style="background: #F9DDD3; color: #8A2A0C">Alerte</span><span>Pic de désabonnements après la campagne du 10/12</span></div>
-</section>
-<section class="pn" style="flex: 2 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<h2>Objectifs du mois</h2>
-<div><div style="display: flex; justify-content: space-between"><span>Inscriptions Beyond Borders 2027</span><strong>38 / 140</strong></div><div style="height: 10px; border-radius: 5px; background: #E5DACB; margin-top: 6px"><div style="width: 27%; height: 10px; border-radius: 5px; background: #F0A014"></div></div></div>
-<div><div style="display: flex; justify-content: space-between"><span>Chiffre d'affaires SASU</span><strong>5 990 / 8 000 €</strong></div><div style="height: 10px; border-radius: 5px; background: #E5DACB; margin-top: 6px"><div style="width: 75%; height: 10px; border-radius: 5px; background: #F0A014"></div></div></div>
-<a href="objectifs.html" style="color: #A86000; font-weight: 700; min-height: 44px; display: inline-flex; align-items: center">Voir tous les objectifs</a>
-</section>
-</div>
+<div class="app">
+<nav class="nav"><div class="logo">BEYOND THE TRACK</div><div class="mu sm pad">Pilotage · SASU</div><a href="index.html" class="on">Vue d'ensemble</a><a href="contacts.html">Contacts</a><a href="course.html">Courses</a><a href="partenaires.html">Partenaires</a><a href="pipelines.html">Pipelines</a><a href="analytique.html">Analytique</a><a href="economique.html">Économique</a><a href="objectifs.html">Objectifs</a><a href="reglages.html">Réglages</a></nav>
+<main>
+<div class="tabs"><button type="button" class="bt on">Toutes les marques</button><button type="button" class="bt"><span class="dot" style="background:#F0A014"></span>Beyond The Track</button><button type="button" class="bt"><span class="dot" style="background:#7CC4F0"></span>Sillage</button><button type="button" class="bt"><span class="dot" style="background:#E8825E"></span>UltraRide</button><button type="button" class="bt"><span class="dot" style="background:#B7A6F2"></span>Beyond Event</button></div><div class="top"><div class="grow"><h1>Vue d'ensemble</h1><div class="mu">Toutes les marques réunies</div></div></div><div class="kpis"><div class="pn"><div class="lb">Contacts uniques</div><div class="kv">0</div><div class="mu">une fiche par personne</div></div><div class="pn"><div class="lb">Chiffre d'affaires du mois</div><div class="kv">0 €</div><div class="mu"></div></div><div class="pn"><div class="lb">Inscriptions du mois</div><div class="kv">0</div><div class="mu"></div></div><div class="pn"><div class="lb">Abonnés aux applications</div><div class="kv">0</div><div class="mu">Sillage et UltraRide</div></div></div><div class="rw"><section class="pn col" style="flex:3 1 520px;min-width:0"><div class="hd"><h2>Par marque</h2></div><div class="sx"><table class="t" style="min-width:520px"><thead><tr><th scope="col">Marque</th><th scope="col" class="r">Contacts</th><th scope="col" class="r">CA du mois</th><th scope="col" class="r">Audience</th><th scope="col" class="r">Sessions site</th></tr></thead><tbody><tr><th scope="row"><span class="dot" style="background:#F0A014"></span>Beyond The Track</th><td class="r">0</td><td class="r">0 €</td><td class="r">0</td><td class="r">0</td></tr><tr><th scope="row"><span class="dot" style="background:#7CC4F0"></span>Sillage</th><td class="r">0</td><td class="r">0 €</td><td class="r">0</td><td class="r">0</td></tr><tr><th scope="row"><span class="dot" style="background:#E8825E"></span>UltraRide</th><td class="r">0</td><td class="r">0 €</td><td class="r">0</td><td class="r">0</td></tr><tr><th scope="row"><span class="dot" style="background:#B7A6F2"></span>Beyond Event</th><td class="r">0</td><td class="r">0 €</td><td class="r">0</td><td class="r">0</td></tr></tbody></table></div></section><section class="pn col" style="flex:2 1 320px;min-width:0"><div class="hd"><h2>Connecteurs</h2></div><div class="kvl"><span>Brevo</span><span class="chip">Non connecté</span></div><div class="kvl"><span>Stripe</span><span class="chip">Non connecté</span></div><div class="kvl"><span>Njuko</span><span class="chip">Non connecté</span></div><div class="kvl"><span>Comptes Sillage et UltraRide</span><span class="chip">Non connecté</span></div><div class="kvl"><span>Google Analytics</span><span class="chip">Non connecté</span></div><div class="kvl"><span>Meta (Instagram, Facebook)</span><span class="chip">Non connecté</span></div><div class="kvl"><span>Webflow</span><span class="chip">Non connecté</span></div></section></div><div class="rw"><section class="pn col" style="flex:3 1 520px;min-width:0"><div class="hd"><h2>Activité récente</h2></div><div class="vide">Aucune activité pour l'instant.</div></section><section class="pn col" style="flex:2 1 320px;min-width:0"><div class="hd"><h2>Doublons probables</h2></div><div class="kv">0</div><div class="mu">fiche à vérifier</div></section></div><div class="rw"><section class="pn col" style="flex:3 1 520px;min-width:0"><div class="hd"><h2>À faire aujourd'hui</h2><button type="button" class="bt2">+ Ajouter une tâche</button></div><div class="vide">Aucune tâche.</div></section><section class="pn col" style="flex:2 1 320px;min-width:0"><div class="hd"><h2>Objectifs du mois</h2></div><div class="vide">Aucun objectif défini.</div></section></div>
 </main>
 </div>
 </body>

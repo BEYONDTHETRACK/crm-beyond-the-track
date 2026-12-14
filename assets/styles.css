@@ -1,0 +1,40 @@
+body{margin:0;background:#F7F3EC;color:#2A1408;font-family:Lato,sans-serif;font-size:14px;line-height:1.45}
+h1,h2{font-family:Oswald,sans-serif;font-weight:600;margin:0}
+h1{font-size:34px}
+h2{font-size:17px;letter-spacing:.03em;text-transform:uppercase}
+.app{display:flex;flex-wrap:wrap;min-height:100vh}
+.nav{flex:1 1 210px;box-sizing:border-box;padding:24px 16px;background:#FFFFFF;border-right:1px solid #E5DACB;display:flex;flex-direction:column;gap:4px}
+.nav a{display:block;padding:11px 12px;border-radius:8px;color:#6B5A4E;text-decoration:none}
+.nav a:hover{color:#2A1408;background:#F1EADF}
+.nav a.on{color:#2A1408;background:#F0A014;font-weight:700}
+.logo{font-family:Oswald,sans-serif;font-weight:600;font-size:20px;letter-spacing:.04em;color:#A86000;padding:0 12px}
+.pad{padding:0 12px 20px}
+main{flex:999 1 560px;min-width:0;box-sizing:border-box;padding:28px 32px;display:flex;flex-direction:column;gap:20px}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.grow{flex-grow:1}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.rw{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.pn{background:#FFFFFF;border:1px solid #E5DACB;border-radius:12px;padding:20px;box-sizing:border-box}
+.col{display:flex;flex-direction:column;gap:12px}
+.hd{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.lb{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:#6B5A4E}
+.kv{font-family:Oswald,sans-serif;font-size:36px}
+.mu{color:#6B5A4E}
+.sm{font-size:12px}
+.vide{padding:28px 16px;text-align:center;color:#6B5A4E;background:#F7F3EC;border:1px dashed #D3C4B1;border-radius:8px}
+.sx{overflow-x:auto}
+.t{width:100%;border-collapse:separate;border-spacing:0}
+.t th,.t td{padding:11px 12px;text-align:left;border-bottom:1px solid #E5DACB}
+.t thead th{font-size:12px;color:#6B5A4E;text-transform:uppercase;letter-spacing:.05em}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
+.t .r{text-align:right}
+.chip{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;font-weight:700;background:#E5DACB}
+.bt,.bt2{font:inherit;min-height:44px;padding:0 14px;border:1px solid #E5DACB;background:#FFFFFF;color:#2A1408;cursor:pointer}
+.bt{border-radius:99px}
+.bt2{border-radius:8px}
+.bt.on{background:#501400;border-color:#501400;color:#FFFFFF;font-weight:700}
+.pri{background:#F0A014;border-color:#F0A014;font-weight:700}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
+.kvl{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:32px}
+.fl div{margin-bottom:10px}

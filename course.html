@@ -4,105 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Vue par course · Pilotage Beyond The Track</title>
+<title>Courses · Pilotage Beyond The Track</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Oswald:wght@500;600&display=swap">
-<style>
-body{margin:0;background:#F7F3EC;color:#2A1408;font-family:Lato,sans-serif;font-size:14px;line-height:1.45}
-h1,h2{font-family:Oswald,sans-serif;font-weight:600;margin:0}
-h2{font-size:17px;letter-spacing:.03em;text-transform:uppercase}
-.nav a{display:block;padding:11px 12px;border-radius:8px;color:#6B5A4E;text-decoration:none}
-.nav a:hover{color:#2A1408;background:#F1EADF}
-.nav a.on{color:#2A1408;background:#F0A014;font-weight:700}
-.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip}
-.t th,.t td{padding:11px 12px;text-align:left;border-bottom:1px solid #E5DACB}
-.t thead th{font-size:12px;color:#6B5A4E;text-transform:uppercase;letter-spacing:.05em}
-.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
-.t tfoot td,.t tfoot th{border-bottom:0;border-top:1px solid #6B5A4E}
-.chip{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;font-weight:700}
-.pn{background:#FFFFFF;border:1px solid #E5DACB;border-radius:12px;padding:20px;box-sizing:border-box}
-.mu{color:#6B5A4E}
-.bt{font:inherit;min-height:44px;padding:0 14px;border-radius:99px;border:1px solid #E5DACB;background:transparent;color:#2A1408;cursor:pointer}
-.bt.on{background:#501400;color:#FFFFFF;font-weight:700}
-.tr{height:10px;border-radius:5px;background:#E5DACB}
-.bar{height:10px;border-radius:5px;background:#F0A014}
-.kv{font-family:Oswald,sans-serif;font-size:36px}
-</style>
+<link rel="stylesheet" href="assets/styles.css">
 <script src="assets/verrou.js"></script>
 </head>
 <body>
-<div style="display: flex; flex-wrap: wrap; min-height: 100vh">
-<nav class="nav" style="flex: 1 1 210px; box-sizing: border-box; padding: 24px 16px; background: #FFFFFF; border-right: 1px solid #E5DACB; display: flex; flex-direction: column; gap: 4px">
-<div style="font-family: Oswald, sans-serif; font-weight: 600; font-size: 20px; letter-spacing: 0.04em; color: #A86000; padding: 0 12px">BEYOND THE TRACK</div>
-<div class="mu" style="font-size: 12px; padding: 0 12px 20px">Pilotage · SASU</div>
-<a href="index.html">Vue d'ensemble</a>
-<a href="contacts.html">Contacts</a>
-<a href="course.html" class="on">Courses</a>
-<a href="partenaires.html">Partenaires</a>
-<a href="pipelines.html">Pipelines</a>
-<a href="analytique.html">Analytique</a>
-<a href="economique.html">Économique</a>
-<a href="objectifs.html">Objectifs</a>
-<a href="reglages.html">Réglages</a>
-</nav>
-<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 28px 32px; display: flex; flex-direction: column; gap: 20px">
-<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
-<button class="bt on">Beyond Borders 2027</button>
-<button class="bt">Chasing The Sun 2026</button>
-<button class="bt">Beyond Borders 2026</button>
-<span class="chip" style="margin-left: auto; border: 1px dashed #6B5A4E; color: #6B5A4E">Données d'exemple</span>
-</div>
-<div>
-<h1 style="font-size: 34px">Beyond Borders 2027</h1>
-<div class="mu">Départs du 12 au 16 mai 2027 · J-149 · inscriptions ouvertes</div>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
-<div class="pn"><div class="mu" style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em">Inscrits</div><div class="kv">38 <span class="mu" style="font-family: Lato, sans-serif; font-size: 14px">sur 140 visés</span></div><div class="tr" style="margin-top: 6px"><div class="bar" style="width: 27%"></div></div></div>
-<div class="pn"><div class="mu" style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em">Chiffre d'affaires</div><div class="kv" style="color: #A86000">6 780 €</div><div class="mu">depuis l'ouverture</div></div>
-<div class="pn"><div class="mu" style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em">Déjà venus en 2026</div><div class="kv">16</div><div class="mu">sur 38 inscrits, soit 42 %</div></div>
-<div class="pn"><div class="mu" style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em">Inscriptions commencées</div><div class="kv">21</div><div class="mu">à relancer</div></div>
-</div>
-<section class="pn" style="display: flex; flex-direction: column; gap: 12px">
-<h2>Remplissage par distance</h2>
-<div style="overflow-x: auto">
-<table class="t" style="min-width: 640px">
-<thead><tr><th scope="col" style="width: 18%">Distance</th><th scope="col" style="width: 12%; text-align: right">Solo</th><th scope="col" style="width: 12%; text-align: right">Duo</th><th scope="col" style="width: 14%; text-align: right">Inscrits</th><th scope="col" style="width: 26%">Objectif</th><th scope="col" style="width: 18%; text-align: right">Chiffre d'affaires</th></tr></thead>
-<tbody>
-<tr><th scope="row">800 km</th><td style="text-align: right">12</td><td style="text-align: right">4</td><td style="text-align: right">16</td><td><div style="display: flex; align-items: center; gap: 10px"><div class="tr" style="flex-grow: 1"><div class="bar" style="width: 27%"></div></div><span class="mu">60</span></div></td><td style="text-align: right">2 240 €</td></tr>
-<tr><th scope="row">1 200 km</th><td style="text-align: right">10</td><td style="text-align: right">4</td><td style="text-align: right">14</td><td><div style="display: flex; align-items: center; gap: 10px"><div class="tr" style="flex-grow: 1"><div class="bar" style="width: 28%"></div></div><span class="mu">50</span></div></td><td style="text-align: right">2 380 €</td></tr>
-<tr><th scope="row">2 000 km</th><td style="text-align: right">8</td><td style="text-align: right">0</td><td style="text-align: right">8</td><td><div style="display: flex; align-items: center; gap: 10px"><div class="tr" style="flex-grow: 1"><div class="bar" style="width: 27%"></div></div><span class="mu">30</span></div></td><td style="text-align: right">2 160 €</td></tr>
-</tbody>
-<tfoot><tr><th scope="row">Total</th><td style="text-align: right; font-weight: 700">30</td><td style="text-align: right; font-weight: 700">8</td><td style="text-align: right; font-weight: 700">38</td><td><span class="mu">140 visés</span></td><td style="text-align: right; font-weight: 700">6 780 €</td></tr></tfoot>
-</table>
-</div>
-</section>
-<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
-<section class="pn" style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<h2>Codes promo et options</h2>
-<div style="overflow-x: auto">
-<table class="t" style="min-width: 280px">
-<thead><tr><th scope="col" style="width: 70%">Élément</th><th scope="col" style="width: 30%; text-align: right">Inscrits</th></tr></thead>
-<tbody>
-<tr><th scope="row">Code BTTFAMILY</th><td style="text-align: right">9</td></tr>
-<tr><th scope="row">Assurance annulation</th><td style="text-align: right">11</td></tr>
-<tr><th scope="row">Assurance accident</th><td style="text-align: right">17</td></tr>
-</tbody>
-</table>
-</div>
-</section>
-<section class="pn" style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<h2>D'où viennent les inscrits</h2>
-<div><div style="display: flex; justify-content: space-between"><span>Instagram</span><strong>14</strong></div><div class="tr" style="margin-top: 6px"><div class="bar" style="width: 100%"></div></div></div>
-<div><div style="display: flex; justify-content: space-between"><span>E-mails Brevo</span><strong>11</strong></div><div class="tr" style="margin-top: 6px"><div class="bar" style="width: 79%"></div></div></div>
-<div><div style="display: flex; justify-content: space-between"><span>Recherche Google</span><strong>9</strong></div><div class="tr" style="margin-top: 6px"><div class="bar" style="width: 64%"></div></div></div>
-<div><div style="display: flex; justify-content: space-between"><span>Autres</span><strong>4</strong></div><div class="tr" style="margin-top: 6px"><div class="bar" style="width: 29%"></div></div></div>
-</section>
-<section class="pn" style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<h2>Fidélité</h2>
-<div><div class="kv">71</div><div class="mu">finishers 2026 pas encore inscrits en 2027</div></div>
-<a href="contacts.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; border-radius: 8px; background: #F0A014; color: #2A1408; font-weight: 700; text-decoration: none; align-self: flex-start">Voir ce segment</a>
-<div class="mu" style="font-size: 13px">Comparaison avec l'édition 2026 au même nombre de jours avant le départ : disponible dès que l'historique Njuko est importé.</div>
-</section>
-</div>
+<div class="app">
+<nav class="nav"><div class="logo">BEYOND THE TRACK</div><div class="mu sm pad">Pilotage · SASU</div><a href="index.html">Vue d'ensemble</a><a href="contacts.html">Contacts</a><a href="course.html" class="on">Courses</a><a href="partenaires.html">Partenaires</a><a href="pipelines.html">Pipelines</a><a href="analytique.html">Analytique</a><a href="economique.html">Économique</a><a href="objectifs.html">Objectifs</a><a href="reglages.html">Réglages</a></nav>
+<main>
+<div class="top"><div class="grow"><h1>Courses</h1><div class="mu">Aucune course créée</div></div><button type="button" class="bt2 pri">+ Nouvelle course</button></div><div class="kpis"><div class="pn"><div class="lb">Inscrits</div><div class="kv">0</div><div class="mu"></div></div><div class="pn"><div class="lb">Chiffre d'affaires</div><div class="kv">0 €</div><div class="mu"></div></div><div class="pn"><div class="lb">Déjà venus l'année précédente</div><div class="kv">0</div><div class="mu"></div></div><div class="pn"><div class="lb">Inscriptions commencées</div><div class="kv">0</div><div class="mu"></div></div></div><section class="pn col"><div class="hd"><h2>Remplissage par distance</h2></div><div class="sx"><table class="t" style="min-width:640px"><thead><tr><th scope="col">Distance</th><th scope="col" class="r">Solo</th><th scope="col" class="r">Duo</th><th scope="col" class="r">Inscrits</th><th scope="col">Objectif</th><th scope="col" class="r">Chiffre d'affaires</th></tr></thead><tbody></tbody></table></div><div class="vide">Crée une course pour suivre son remplissage.</div></section><div class="rw"><section class="pn col" style="flex:1 1 300px;min-width:0"><div class="hd"><h2>Codes promo et options</h2></div><div class="vide">Aucune donnée.</div></section><section class="pn col" style="flex:1 1 300px;min-width:0"><div class="hd"><h2>D'où viennent les inscrits</h2></div><div class="vide">Aucune donnée.</div></section><section class="pn col" style="flex:1 1 300px;min-width:0"><div class="hd"><h2>Fidélité</h2></div><div class="vide">Aucune donnée.</div></section></div>
 </main>
 </div>
 </body>
