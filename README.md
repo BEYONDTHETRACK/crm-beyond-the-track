@@ -1,6 +1,6 @@
 # Pilotage Beyond The Track
 
-Outil de pilotage (CRM, analytique, économique) pour les marques Beyond The Track, Sillage, UltraRide et Beyond Event.
+Outil de pilotage (CRM, analytique, économique, comptabilité) pour les marques Beyond The Track, Sillage, UltraRide et Beyond Event.
 
 ## État actuel
 
@@ -15,4 +15,4 @@ Le code d'accès est un verrou provisoire côté navigateur. Il ne protège pas 
 
 ## Pages
 
-`index.html` (vue d'ensemble), `contacts.html`, `contact.html`, `course.html`, `partenaires.html`, `pipelines.html`, `analytique.html`, `economique.html`, `objectifs.html`, `reglages.html`.
+`index.html` (vue d'ensemble), `contacts.html`, `contact.html`, `course.html`, `partenaires.html`, `pipelines.html`, `analytique.html`, `economique.html`, `comptabilite.html`, `objectifs.html`, `reglages.html`.
