@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Réglages · Pilotage Beyond The Track</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Oswald:wght@500;600&display=swap">
+<style>
+body{margin:0;background:#F7F3EC;color:#2A1408;font-family:Lato,sans-serif;font-size:14px;line-height:1.45}
+h1,h2{font-family:Oswald,sans-serif;font-weight:600;margin:0}
+h2{font-size:17px;letter-spacing:.03em;text-transform:uppercase}
+.nav a{display:block;padding:11px 12px;border-radius:8px;color:#6B5A4E;text-decoration:none}
+.nav a:hover{color:#2A1408;background:#F1EADF}
+.nav a.on{color:#2A1408;background:#F0A014;font-weight:700}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip}
+.t th,.t td{padding:11px 12px;text-align:left;border-bottom:1px solid #E5DACB}
+.t thead th{font-size:12px;color:#6B5A4E;text-transform:uppercase;letter-spacing:.05em}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
+.chip{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;font-weight:700}
+.pn{background:#FFFFFF;border:1px solid #E5DACB;border-radius:12px;padding:20px;box-sizing:border-box}
+.mu{color:#6B5A4E}
+.bt{font:inherit;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid #E5DACB;background:#FFFFFF;color:#2A1408;cursor:pointer}
+</style>
+<script src="assets/verrou.js"></script>
+</head>
+<body>
+<div style="display: flex; flex-wrap: wrap; min-height: 100vh">
+<nav class="nav" style="flex: 1 1 210px; box-sizing: border-box; padding: 24px 16px; background: #FFFFFF; border-right: 1px solid #E5DACB; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: Oswald, sans-serif; font-weight: 600; font-size: 20px; letter-spacing: 0.04em; color: #A86000; padding: 0 12px">BEYOND THE TRACK</div>
+<div class="mu" style="font-size: 12px; padding: 0 12px 20px">Pilotage · SASU</div>
+<a href="index.html">Vue d'ensemble</a>
+<a href="contacts.html">Contacts</a>
+<a href="course.html">Courses</a>
+<a href="partenaires.html">Partenaires</a>
+<a href="pipelines.html">Pipelines</a>
+<a href="analytique.html">Analytique</a>
+<a href="economique.html">Économique</a>
+<a href="objectifs.html">Objectifs</a>
+<a href="reglages.html" class="on">Réglages</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 28px 32px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end">
+<div style="flex-grow: 1">
+<h1 style="font-size: 34px">Réglages</h1>
+<div class="mu">Synchronisations, accès et données personnelles</div>
+</div>
+<span class="chip" style="border: 1px dashed #6B5A4E; color: #6B5A4E">Données d'exemple</span>
+</div>
+<section class="pn" style="display: flex; flex-direction: column; gap: 12px">
+<h2>Journal des synchronisations</h2>
+<div style="overflow-x: auto">
+<table class="t" style="min-width: 720px">
+<thead><tr><th scope="col" style="width: 22%">Connecteur</th><th scope="col" style="width: 18%">Dernier passage</th><th scope="col" style="width: 26%">Importé</th><th scope="col" style="width: 16%">État</th><th scope="col" style="width: 18%">Action</th></tr></thead>
+<tbody>
+<tr><th scope="row">Brevo</th><td>Aujourd'hui 10:42</td><td>128 ouvertures, 14 clics</td><td><span class="chip" style="background: #DDF0D8; color: #1F5A1A">Réussi</span></td><td><button class="bt">Voir le détail</button></td></tr>
+<tr><th scope="row">Stripe</th><td>Aujourd'hui 10:15</td><td>3 paiements</td><td><span class="chip" style="background: #DDF0D8; color: #1F5A1A">Réussi</span></td><td><button class="bt">Voir le détail</button></td></tr>
+<tr><th scope="row">Njuko</th><td>Hier 18:00</td><td>0 inscription</td><td><span class="chip" style="background: #F9DDD3; color: #8A2A0C">Échec</span></td><td><button class="bt">Relancer</button></td></tr>
+<tr><th scope="row">Google Analytics</th><td>Cette nuit 03:00</td><td>Relevé de la veille</td><td><span class="chip" style="background: #DDF0D8; color: #1F5A1A">Réussi</span></td><td><button class="bt">Voir le détail</button></td></tr>
+<tr><th scope="row">Meta, via Chrome</th><td>Aujourd'hui 07:30</td><td>2 comptes relevés</td><td><span class="chip" style="background: #FBE6BD; color: #6B4300">Partiel</span></td><td><button class="bt">Voir le détail</button></td></tr>
+<tr><th scope="row">Webflow</th><td>Aujourd'hui 08:05</td><td>1 commande</td><td><span class="chip" style="background: #DDF0D8; color: #1F5A1A">Réussi</span></td><td><button class="bt">Voir le détail</button></td></tr>
+</tbody>
+</table>
+</div>
+<div class="mu" style="font-size: 13px">Un échec crée une alerte. Les lignes rejetées restent consultables pour être corrigées et réimportées.</div>
+</section>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<section class="pn" style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between"><h2>Rôles d'accès</h2><button class="bt">+ Inviter une personne</button></div>
+<div style="overflow-x: auto">
+<table class="t" style="min-width: 400px">
+<thead><tr><th scope="col" style="width: 30%">Personne</th><th scope="col" style="width: 26%">Rôle</th><th scope="col" style="width: 44%">Accès</th></tr></thead>
+<tbody>
+<tr><th scope="row">Antoine</th><td>Administrateur</td><td>Tous les volets, réglages compris</td></tr>
+<tr><th scope="row">[MARKETING ET SPONSORS]</th><td>Marketing</td><td>Partenaires, analytique, contacts en lecture seule</td></tr>
+<tr><th scope="row">[INVITÉ]</th><td>Lecture</td><td>Vue d'ensemble uniquement</td></tr>
+</tbody>
+</table>
+</div>
+<div class="mu" style="font-size: 13px">Le volet économique et les réglages restent réservés à l'administrateur.</div>
+</section>
+<section class="pn" style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<h2>Données personnelles</h2>
+<div style="overflow-x: auto">
+<table class="t" style="min-width: 400px">
+<thead><tr><th scope="col" style="width: 26%">Demande</th><th scope="col" style="width: 26%">Contact</th><th scope="col" style="width: 22%">Reçue le</th><th scope="col" style="width: 26%">État</th></tr></thead>
+<tbody>
+<tr><th scope="row">Suppression</th><td>Olivier S.</td><td>11/12/2026</td><td><span class="chip" style="background: #FBE6BD; color: #6B4300">À traiter</span></td></tr>
+<tr><th scope="row">Export</th><td>Camille T.</td><td>02/12/2026</td><td><span class="chip" style="background: #DDF0D8; color: #1F5A1A">Envoyé</span></td></tr>
+</tbody>
+</table>
+</div>
+<div class="mu" style="font-size: 13px">Une suppression efface la fiche ici et prévient pour Brevo, Njuko et les applications. Délai légal de réponse : un mois.</div>
+<div><div class="mu" style="font-size: 12px">Sous-traitants déclarés</div><div>Supabase, Brevo, Stripe, Njuko, Google, Meta, Webflow, Cloudflare</div></div>
+</section>
+</div>
+</main>
+</div>
+</body>
+</html>
